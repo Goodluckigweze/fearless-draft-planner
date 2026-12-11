@@ -7,3 +7,4 @@ from .persistence import save_series, load_series
 from .depth import pool_depth
 from .profiles import ProfileCacheError, load_profiles
 from .matchups import counter_score, synergy_score, top_counters, top_synergies
+from .analytics import forecast_series
