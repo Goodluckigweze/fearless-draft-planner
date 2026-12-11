@@ -42,12 +42,28 @@ and filter by role. Press Finish game and both teams picks become
 Fearless locked for the rest of the series, while bans do not carry
 over. Illegal moves are refused with the reason named.
 
-The side panel shows pool depth by role with dry and thin warnings,
-plus top pick and ban suggestions with reasons, updated after every
-action. The Python engine also exports a plain text series plan a
-coach can paste into chat, saves and loads a series mid draft with
-validation, returns pool depth visualisation data, and explains any
-pick with a full score breakdown.
+Every champion tile carries a data profile: damage type, range
+class and scaling label, derived from Riot Data Dragon ratings,
+base attack range and stat growth, and labelled on the board as
+rough estimates, not actual damage or ability scaling. The side
+panel shows pool depth by role with dry and thin warnings and a
+next game depth forecast line per role, plus top pick and ban
+suggestions with reasons, updated after every action. The series
+saves and loads in the browser, with JSON export and import
+validated against the Fearless rules, so a tampered save that
+re-picks a locked champion is refused with the reason named.
+
+The Python engine also exports a plain text series plan a coach can
+paste into chat, saves and loads a series mid draft with
+validation, returns pool depth visualisation data, explains any
+pick with a full score breakdown, holds validated champion data
+profiles for all 173 champions, scores counters and synergies
+from draft tags and profile fields with plain word reasons, and
+forecasts pool exhaustion by role across the remaining games with
+worst case and expected case, thin and dry game numbers, plain
+word warnings and stated assumptions. The counter, synergy,
+scaling and forecast layers are labelled heuristics from Data
+Dragon tags and profiles, not pro match statistics.
 
 ## How we built it, tool by tool, stated honestly
 
@@ -63,7 +79,7 @@ agreement signed the same day. Junie CLI 26.12.1 was installed from
 the official JetBrains installer that evening, authenticated
 against the entrant JetBrains account.
 
-Four dated Junie sessions then ran on 11 December 2026, each a
+Eight dated Junie sessions then ran on 11 December 2026, each a
 bounded task under the committed guidelines, each committed with
 Junie and the date in the commit message:
 
@@ -77,6 +93,28 @@ Junie and the date in the commit message:
    and a scorer refactor verified unchanged by 600 recommendation
    comparisons against the previous scorer. The suite went from
    52 tests to 64.
+5. Champion data profiles, fearless/profiles.py: a validated
+   profile for all 173 champions joined from the cached Data
+   Dragon file only, with derived damage type, range class and
+   scaling label documented as heuristics, with tests. The suite
+   went from 64 tests to 107.
+6. Counter and synergy data layer, fearless/matchups.py, derived
+   transparently from draft tags and Data Dragon profile fields
+   with plain word reasons, labelled in code as a heuristic and
+   not pro match statistics or GRID data, with tests. The suite
+   went from 107 tests to 135.
+7. Series pool exhaustion forecast, fearless/analytics.py: a
+   deterministic forecast by role across the remaining games with
+   worst case and expected case, thin and dry game numbers, plain
+   word warnings, stated assumptions and a heuristic damage and
+   range balance forecast, with tests. The suite went from
+   135 tests to 158.
+8. Browser board data wiring: profile fields exported for all
+   173 champions into app/champions.js and app/champions.json and
+   shown on the board tiles, browser series save and load with
+   localStorage and JSON export and import validated against the
+   Fearless rules, and a next game depth forecast line per role,
+   with tests. The suite went from 158 tests to 161.
 
 Engine legality rules and scoring weights were not changed by any
 Junie session. JUNIE_SESSION.md in the repo records each session
@@ -103,10 +141,12 @@ five minute judge verification in the README.
 
 ## Accomplishments
 
-A tested rules engine, not a mockup: 64 tests covering Fearless
+A tested rules engine, not a mockup: 161 tests covering Fearless
 locking for both teams, bans not carrying over, duplicate refusal,
 spend cost, recommendation legality, the full roster, export, save
-and load validation, pool depth data and explainable breakdowns.
+and load validation, pool depth data, explainable breakdowns,
+champion data profiles, counter and synergy heuristics, the pool
+exhaustion forecast and the browser board data export.
 A live board any judge can open with no build step and no network
 needed beyond the page itself. Genuine, dated, committed Junie
 build evidence with honest credits throughout.
@@ -122,8 +162,7 @@ made the workflow story stronger, not weaker.
 
 Coach entered power priors per team, GRID priors used locally
 during the hackathon if access lands and never committed, and
-series save and load in the browser board to match the Python
-engine.
+richer profile priors once a coach can enter their own.
 
 ## Built with
 

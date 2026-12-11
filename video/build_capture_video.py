@@ -3,7 +3,7 @@
 per scene time fit to narration, burned captions, voiceover."""
 import json, os, subprocess
 
-BASE = "/tmp/skyvideo"
+BASE = "/tmp/skyvideo2"
 OUT = os.path.expanduser("~/workspace/your_files/fearless-draft-planner-demo.mp4")
 scenes = json.load(open(BASE + "/scenes.json"))
 data = json.load(open(BASE + "/markers.json"))
