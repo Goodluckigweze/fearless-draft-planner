@@ -1,0 +1,2323 @@
+[
+ {
+  "name": "Aatrox",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "scaling"
+  ],
+  "power": 0.72,
+  "curated": true
+ },
+ {
+  "name": "Ahri",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "early",
+   "pick"
+  ],
+  "power": 0.74,
+  "curated": true
+ },
+ {
+  "name": "Akali",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.63,
+  "curated": true
+ },
+ {
+  "name": "Akshan",
+  "roles": [
+   "mid",
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Alistar",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "peel"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Ambessa",
+  "roles": [
+   "top",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "flex"
+  ],
+  "power": 0.69,
+  "curated": true
+ },
+ {
+  "name": "Amumu",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Anivia",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Annie",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Aphelios",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Ashe",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "tags": [
+   "early",
+   "flex",
+   "pick"
+  ],
+  "power": 0.68,
+  "curated": true
+ },
+ {
+  "name": "Aurelion Sol",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Aurora",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "pick"
+  ],
+  "power": 0.66,
+  "curated": true
+ },
+ {
+  "name": "Azir",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "peel",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.69,
+  "curated": true
+ },
+ {
+  "name": "Bard",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Bel'Veth",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Blitzcrank",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Brand",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Braum",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "frontline",
+   "peel"
+  ],
+  "power": 0.63,
+  "curated": true
+ },
+ {
+  "name": "Briar",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Caitlyn",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "early",
+   "poke"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Camille",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "pick",
+   "split"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Cassiopeia",
+  "roles": [
+   "mid",
+   "adc"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Cho'Gath",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Corki",
+  "roles": [
+   "mid",
+   "adc"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "scaling"
+  ],
+  "power": 0.62,
+  "curated": true
+ },
+ {
+  "name": "Darius",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Diana",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Dr. Mundo",
+  "roles": [
+   "top",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Draven",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Ekko",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Elise",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Evelynn",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Ezreal",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "poke",
+   "scaling"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Fiddlesticks",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Fiora",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Fizz",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Galio",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Gangplank",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Garen",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Gnar",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "engage",
+   "frontline"
+  ],
+  "power": 0.62,
+  "curated": true
+ },
+ {
+  "name": "Gragas",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Graves",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Gwen",
+  "roles": [
+   "top",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "flex"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Hecarim",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Heimerdinger",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Hwei",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Illaoi",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Irelia",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Ivern",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Janna",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Jarvan IV",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Jax",
+  "roles": [
+   "top",
+   "jungle"
+  ],
+  "tags": [
+   "flex",
+   "scaling",
+   "split"
+  ],
+  "power": 0.66,
+  "curated": true
+ },
+ {
+  "name": "Jayce",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Jhin",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Jinx",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "protect",
+   "scaling"
+  ],
+  "power": 0.66,
+  "curated": true
+ },
+ {
+  "name": "K'Sante",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "frontline",
+   "peel"
+  ],
+  "power": 0.68,
+  "curated": true
+ },
+ {
+  "name": "Kai'Sa",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "scaling"
+  ],
+  "power": 0.73,
+  "curated": true
+ },
+ {
+  "name": "Kalista",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Karma",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "protect"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Karthus",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kassadin",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Katarina",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kayle",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kayn",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kennen",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kha'Zix",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kindred",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "protect",
+   "scaling"
+  ],
+  "power": 0.6,
+  "curated": true
+ },
+ {
+  "name": "Kled",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Kog'Maw",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "LeBlanc",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Lee Sin",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "early",
+   "pick"
+  ],
+  "power": 0.63,
+  "curated": true
+ },
+ {
+  "name": "Leona",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline"
+  ],
+  "power": 0.68,
+  "curated": true
+ },
+ {
+  "name": "Lillia",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Lissandra",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Locke",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Lucian",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "early"
+  ],
+  "power": 0.66,
+  "curated": true
+ },
+ {
+  "name": "Lulu",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "protect"
+  ],
+  "power": 0.67,
+  "curated": true
+ },
+ {
+  "name": "Lux",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Malphite",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Malzahar",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Maokai",
+  "roles": [
+   "support",
+   "jungle"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Master Yi",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Mel",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Milio",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "protect"
+  ],
+  "power": 0.63,
+  "curated": true
+ },
+ {
+  "name": "Miss Fortune",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "early",
+   "waveclear"
+  ],
+  "power": 0.63,
+  "curated": true
+ },
+ {
+  "name": "Mordekaiser",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Morgana",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Naafiri",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Nami",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Nasus",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Nautilus",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "pick"
+  ],
+  "power": 0.72,
+  "curated": true
+ },
+ {
+  "name": "Neeko",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "pick"
+  ],
+  "power": 0.66,
+  "curated": true
+ },
+ {
+  "name": "Nidalee",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Nilah",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Nocturne",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Nunu & Willump",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Olaf",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Orianna",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "protect",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.7,
+  "curated": true
+ },
+ {
+  "name": "Ornn",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "scaling"
+  ],
+  "power": 0.67,
+  "curated": true
+ },
+ {
+  "name": "Pantheon",
+  "roles": [
+   "jungle",
+   "support"
+  ],
+  "tags": [
+   "early",
+   "flex",
+   "pick"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Poppy",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Pyke",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "dive",
+   "peel",
+   "pick",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Qiyana",
+  "roles": [
+   "jungle",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Quinn",
+  "roles": [
+   "top",
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Rakan",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "dive",
+   "engage"
+  ],
+  "power": 0.7,
+  "curated": true
+ },
+ {
+  "name": "Rammus",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Rek'Sai",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Rell",
+  "roles": [
+   "support",
+   "jungle"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Renata Glasc",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.61,
+  "curated": true
+ },
+ {
+  "name": "Renekton",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "early"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Rengar",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Riven",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Rumble",
+  "roles": [
+   "top",
+   "mid"
+  ],
+  "tags": [
+   "early",
+   "flex",
+   "waveclear"
+  ],
+  "power": 0.68,
+  "curated": true
+ },
+ {
+  "name": "Ryze",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Samira",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sejuani",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "engage",
+   "frontline"
+  ],
+  "power": 0.7,
+  "curated": true
+ },
+ {
+  "name": "Senna",
+  "roles": [
+   "adc",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "protect",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Seraphine",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sett",
+  "roles": [
+   "top",
+   "support"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Shaco",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Shen",
+  "roles": [
+   "top",
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Shyvana",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Singed",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sion",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sivir",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.62,
+  "curated": true
+ },
+ {
+  "name": "Skarner",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Smolder",
+  "roles": [
+   "adc",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sona",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Soraka",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Swain",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Sylas",
+  "roles": [
+   "mid",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "flex"
+  ],
+  "power": 0.67,
+  "curated": true
+ },
+ {
+  "name": "Syndra",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Tahm Kench",
+  "roles": [
+   "support",
+   "top"
+  ],
+  "tags": [
+   "engage",
+   "flex",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Taliyah",
+  "roles": [
+   "mid",
+   "jungle"
+  ],
+  "tags": [
+   "flex",
+   "pick",
+   "waveclear"
+  ],
+  "power": 0.68,
+  "curated": true
+ },
+ {
+  "name": "Talon",
+  "roles": [
+   "mid",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Taric",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Teemo",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Thresh",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "engage",
+   "frontline",
+   "peel",
+   "protect"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Tristana",
+  "roles": [
+   "adc",
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Trundle",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "flex",
+   "frontline",
+   "split"
+  ],
+  "power": 0.61,
+  "curated": true
+ },
+ {
+  "name": "Tryndamere",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Twisted Fate",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Twitch",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "dive",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Udyr",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Urgot",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Varus",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "early",
+   "poke"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Vayne",
+  "roles": [
+   "adc",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick",
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Veigar",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Vel'Koz",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Vex",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Vi",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.71,
+  "curated": true
+ },
+ {
+  "name": "Viego",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Viktor",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "scaling",
+   "waveclear"
+  ],
+  "power": 0.67,
+  "curated": true
+ },
+ {
+  "name": "Vladimir",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Volibear",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Warwick",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Wukong",
+  "roles": [
+   "jungle",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "flex",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Xayah",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Xerath",
+  "roles": [
+   "mid",
+   "support"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Xin Zhao",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "early"
+  ],
+  "power": 0.67,
+  "curated": true
+ },
+ {
+  "name": "Yasuo",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Yone",
+  "roles": [
+   "mid",
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "flex",
+   "scaling"
+  ],
+  "power": 0.65,
+  "curated": true
+ },
+ {
+  "name": "Yorick",
+  "roles": [
+   "top"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Yunara",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "scaling"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Yuumi",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zaahen",
+  "roles": [
+   "top",
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "flex"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zac",
+  "roles": [
+   "jungle"
+  ],
+  "tags": [
+   "dive",
+   "engage",
+   "frontline"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zed",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "dive",
+   "pick"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zeri",
+  "roles": [
+   "adc"
+  ],
+  "tags": [
+   "protect",
+   "scaling"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Ziggs",
+  "roles": [
+   "mid",
+   "adc"
+  ],
+  "tags": [
+   "flex",
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.64,
+  "curated": true
+ },
+ {
+  "name": "Zilean",
+  "roles": [
+   "support",
+   "mid"
+  ],
+  "tags": [
+   "flex",
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zoe",
+  "roles": [
+   "mid"
+  ],
+  "tags": [
+   "poke",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ },
+ {
+  "name": "Zyra",
+  "roles": [
+   "support"
+  ],
+  "tags": [
+   "peel",
+   "poke",
+   "protect",
+   "waveclear"
+  ],
+  "power": 0.57,
+  "curated": false
+ }
+]

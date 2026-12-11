@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fearless Draft Series Planner</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --line: #2a3038;
+    --text: #e6edf3; --muted: #9aa7b4; --blue: #2f81f7;
+    --red: #f85149; --gold: #d4a017; --green: #3fb950;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 16px 20px 8px; }
+  h1 { margin: 0; font-size: 22px; }
+  .sub { color: var(--muted); margin-top: 4px; font-size: 14px;
+    max-width: 760px; line-height: 1.45; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    padding: 10px 20px; }
+  .bar .group { display: flex; gap: 4px; align-items: center;
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 8px; padding: 4px; }
+  .bar .label { color: var(--muted); font-size: 12px; padding: 0 6px;
+    text-transform: uppercase; letter-spacing: 0.06em; }
+  button { background: transparent; color: var(--text); border: 0;
+    border-radius: 6px; padding: 6px 12px; font-size: 14px;
+    cursor: pointer; }
+  button:hover { background: #21262d; }
+  button.on { background: var(--blue); color: #fff; }
+  button.on.red { background: var(--red); }
+  button.primary { background: var(--gold); color: #111; font-weight: 600; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  #status { padding: 4px 20px; font-size: 15px; }
+  #status b { color: var(--gold); }
+  #message { padding: 0 20px; min-height: 20px; color: var(--red);
+    font-size: 14px; }
+  main { display: grid; grid-template-columns: 1fr 340px; gap: 16px;
+    padding: 8px 20px 24px; align-items: start; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+  .panel h2 { margin: 0 0 10px; font-size: 15px;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--muted); }
+  .teams { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .team h3 { margin: 0 0 8px; font-size: 15px; }
+  .team.blue h3 { color: var(--blue); }
+  .team.red h3 { color: var(--red); }
+  .slots { display: flex; flex-direction: column; gap: 6px; }
+  .slot { border: 1px dashed var(--line); border-radius: 8px;
+    padding: 8px 10px; min-height: 38px; font-size: 14px;
+    color: var(--muted); }
+  .slot.filled { border-style: solid; color: var(--text);
+    background: #1c2129; }
+  .slot .roles { color: var(--muted); font-size: 12px; }
+  .bans { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .bans .ban { display: inline-block; border: 1px solid var(--line);
+    border-radius: 6px; padding: 2px 8px; margin: 2px 2px 0 0;
+    text-decoration: line-through; }
+  .search { width: 100%; padding: 10px 12px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--bg);
+    color: var(--text); font-size: 15px; margin-bottom: 10px; }
+  .grid { display: grid; gap: 8px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .tile { border: 1px solid var(--line); border-radius: 8px;
+    padding: 9px 10px; cursor: pointer; background: #1c2129;
+    text-align: left; width: 100%; }
+  .tile:hover { border-color: var(--blue); }
+  .tile .name { font-weight: 600; font-size: 14px; }
+  .tile .meta { color: var(--muted); font-size: 12px; margin-top: 2px;
+    line-height: 1.4; }
+  .tile .power { color: var(--gold); }
+  .tile.locked, .tile.used { opacity: 0.35; cursor: not-allowed; }
+  .tile.locked .name { text-decoration: line-through; }
+  .tile .state { font-size: 11px; text-transform: uppercase;
+    letter-spacing: 0.05em; }
+  .tile .state.blue { color: var(--blue); }
+  .tile .state.red { color: var(--red); }
+  .tile .state.lock { color: var(--gold); }
+  .depth { margin-bottom: 10px; }
+  .depth .row { display: flex; justify-content: space-between;
+    font-size: 14px; margin-bottom: 3px; }
+  .depth .track { height: 8px; background: #21262d; border-radius: 4px;
+    overflow: hidden; }
+  .depth .fill { height: 100%; background: var(--green); }
+  .depth.thin .fill { background: var(--gold); }
+  .depth.dry .fill { background: var(--red); }
+  .warn { color: var(--gold); font-size: 13px; margin-top: 6px;
+    line-height: 1.45; }
+  .rec { border-top: 1px solid var(--line); padding: 8px 0; }
+  .rec:first-of-type { border-top: 0; }
+  .rec .head { display: flex; justify-content: space-between;
+    font-size: 14px; }
+  .rec .score { color: var(--gold); font-weight: 600; }
+  .rec .why { color: var(--muted); font-size: 12.5px; line-height: 1.5;
+    margin-top: 2px; }
+  footer { padding: 0 20px 24px; color: var(--muted); font-size: 13px;
+    line-height: 1.5; max-width: 820px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fearless Draft Series Planner</h1>
+  <p class="sub">Plan the whole series, not one game. Any champion
+  picked in an earlier game is unavailable to both teams for the rest
+  of the series. Bans do not carry over. Pick and ban below, then
+  finish the game to lock both teams picks and watch the pool
+  shrink.</p>
+</header>
+
+<div class="bar">
+  <div class="group"><span class="label">Series</span>
+    <button data-bo="1">Best of 1</button>
+    <button data-bo="3">Best of 3</button>
+    <button data-bo="5" class="on">Best of 5</button>
+  </div>
+  <div class="group"><span class="label">Acting as</span>
+    <button id="team-blue" class="on">Blue</button>
+    <button id="team-red" class="red">Red</button>
+  </div>
+  <div class="group"><span class="label">Action</span>
+    <button id="act-pick" class="on">Pick</button>
+    <button id="act-ban">Ban</button>
+  </div>
+  <div class="group">
+    <button id="undo">Undo</button>
+    <button id="reset-game">Clear game</button>
+    <button id="finish" class="primary">Finish game, lock picks</button>
+    <button id="reset-series">New series</button>
+  </div>
+</div>
+
+<div id="status"></div>
+<div id="message"></div>
+
+<main>
+  <section>
+    <div class="panel">
+      <div class="teams">
+        <div class="team blue"><h3>Blue team</h3>
+          <div class="slots" id="blue-picks"></div>
+          <div class="bans" id="blue-bans"></div>
+        </div>
+        <div class="team red"><h3>Red team</h3>
+          <div class="slots" id="red-picks"></div>
+          <div class="bans" id="red-bans"></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Champion pool</h2>
+      <input class="search" id="search" type="search"
+        placeholder="Search champions">
+      <div class="bar" style="padding:0 0 10px">
+        <div class="group" id="role-filter">
+          <button data-role="" class="on">All roles</button>
+          <button data-role="top">Top</button>
+          <button data-role="jungle">Jungle</button>
+          <button data-role="mid">Mid</button>
+          <button data-role="adc">ADC</button>
+          <button data-role="support">Support</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="panel">
+      <h2>Pool depth by role</h2>
+      <div id="depth"></div>
+      <div id="warnings"></div>
+    </div>
+    <div class="panel">
+      <h2 id="rec-pick-title">Top picks for blue</h2>
+      <div id="rec-picks"></div>
+    </div>
+    <div class="panel">
+      <h2 id="rec-ban-title">Top bans for blue</h2>
+      <div id="rec-bans"></div>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  Scores combine patch power, composition fit, counter value against
+  the enemy draft, flex value, and a Fearless spend cost that prices
+  saving scarce champions for later games. Every suggestion shows its
+  reasons, so a coach can argue with it. Champion names come from
+  Riot Data Dragon. Roles are curated locally. Power values are
+  editable priors in the Python pool.
+</footer>
+
+<script src="champions.js"></script>
+<script>
+"use strict";
+// Engine and recommender ported faithfully from fearless/engine.py and
+// fearless/recommend.py. Same legality rules, same scoring weights.
+const POOL = {};
+for (const c of window.CHAMPIONS) POOL[c.name] = c;
+const ROLES = ["top", "jungle", "mid", "adc", "support"];
+const ANSWERS = {
+  dive: ["peel", "protect", "frontline"],
+  poke: ["engage", "dive"],
+  scaling: ["early", "pick"],
+  split: ["pick", "engage"],
+  engage: ["peel", "waveclear"],
+};
+const WANTED = ["engage", "frontline", "waveclear", "scaling"];
+
+let bestOf = 5;
+let games = [];           // finished games, picks locked for both teams
+let current = freshGame();
+let team = "blue";
+let action = "pick";
+let roleFilter = "";
+let history = [];         // undo stack of snapshots
+
+function freshGame() {
+  return { blue_picks: [], red_picks: [], blue_bans: [], red_bans: [] };
+}
+function fearlessLocked() {
+  const locked = new Set();
+  for (const g of games) {
+    g.blue_picks.forEach(n => locked.add(n));
+    g.red_picks.forEach(n => locked.add(n));
+  }
+  return locked;
+}
+function usedNow() {
+  return new Set([...current.blue_picks, ...current.red_picks,
+                  ...current.blue_bans, ...current.red_bans]);
+}
+function available() {
+  const locked = fearlessLocked(), used = usedNow();
+  return Object.keys(POOL).filter(n => !locked.has(n) && !used.has(n))
+    .sort();
+}
+function availableByRole() {
+  const out = {};
+  for (const r of ROLES) out[r] = [];
+  for (const name of available())
+    for (const role of POOL[name].roles) out[role].push(name);
+  return out;
+}
+function gamesRemaining() { return bestOf - games.length; }
+function spendCost(name) {
+  const byRole = availableByRole();
+  const costs = POOL[name].roles.map(r => 2.0 / (byRole[r].length + 1));
+  return Math.round(Math.min(...costs) * 1000) / 1000;
+}
+function roleWarnings() {
+  const warnings = [], byRole = availableByRole(), left = gamesRemaining();
+  for (const role of ROLES) {
+    const depth = byRole[role].length;
+    if (depth < left)
+      warnings.push(role + ": only " + depth + " champions left for " +
+        left + " games, our own picks alone will run dry");
+    else if (depth < 2 * left)
+      warnings.push(role + ": " + depth + " champions left for " + left +
+        " games, thin if the opponent spends the same role");
+  }
+  return warnings;
+}
+function tagsOf(names) {
+  const tags = new Set();
+  for (const n of names) POOL[n].tags.forEach(t => tags.add(t));
+  return tags;
+}
+function recommendPick(side, top) {
+  const ours = side === "blue" ? current.blue_picks : current.red_picks;
+  const theirs = side === "blue" ? current.red_picks : current.blue_picks;
+  const ourTags = tagsOf(ours), theirTags = tagsOf(theirs);
+  const missing = WANTED.filter(t => !ourTags.has(t));
+  const answerTags = new Set();
+  for (const t of theirTags)
+    (ANSWERS[t] || []).forEach(x => answerTags.add(x));
+  const scored = [];
+  for (const name of available()) {
+    const champ = POOL[name], reasons = [];
+    let score = champ.power;
+    reasons.push("patch power " + champ.power.toFixed(2));
+    const fit = missing.filter(t => champ.tags.includes(t));
+    if (fit.length) {
+      score += 0.06 * fit.length;
+      reasons.push("fills missing " + fit.join(", "));
+    }
+    const counter = [...answerTags].filter(t => champ.tags.includes(t));
+    if (counter.length) {
+      score += 0.05 * counter.length;
+      reasons.push("answers their draft with " + counter.join(", "));
+    }
+    const cost = spendCost(name);
+    score -= 0.10 * cost;
+    if (cost >= 0.5)
+      reasons.push("spend warning: scarce role depth, cost " + cost +
+        " for later games");
+    else if (cost <= 0.25)
+      reasons.push("cheap to spend, role depth is healthy");
+    if (champ.tags.includes("flex")) {
+      score += 0.02;
+      reasons.push("flex pick, hides our lane assignment");
+    }
+    scored.push([Math.round(score * 1000) / 1000, name, reasons]);
+  }
+  scored.sort((a, b) => b[0] - a[0] || (a[1] < b[1] ? 1 : -1));
+  return scored.slice(0, top);
+}
+function recommendBan(side, top) {
+  const theirs = side === "blue" ? current.red_picks : current.blue_picks;
+  const theirTags = tagsOf(theirs);
+  const scored = [];
+  for (const name of available()) {
+    const champ = POOL[name];
+    const reasons = ["patch power " + champ.power.toFixed(2)];
+    let score = champ.power;
+    const synergy = champ.tags.filter(t => theirTags.has(t));
+    if (synergy.length) {
+      score += 0.05 * synergy.length;
+      reasons.push("synergises with their picks: " + synergy.join(", "));
+    }
+    if (champ.tags.includes("flex")) {
+      score += 0.03;
+      reasons.push("flex threat, hard to draft around");
+    }
+    scored.push([Math.round(score * 1000) / 1000, name, reasons]);
+  }
+  scored.sort((a, b) => b[0] - a[0] || (a[1] < b[1] ? 1 : -1));
+  return scored.slice(0, top);
+}
+
+// Draft actions with the same refusal reasons as the Python engine.
+function snapshot() {
+  history.push(JSON.stringify({ games, current }));
+  if (history.length > 100) history.shift();
+}
+function tryAction(name) {
+  const msg = document.getElementById("message");
+  const locked = fearlessLocked();
+  if (locked.has(name)) {
+    msg.textContent = name + " was picked in an earlier game and is " +
+      "fearless locked.";
+    return;
+  }
+  if (usedNow().has(name)) {
+    msg.textContent = name + " is already used in this draft.";
+    return;
+  }
+  const list = current[team + "_" + action + "s"];
+  if (list.length >= 5) {
+    msg.textContent = team + " already has 5 " + action + "s.";
+    return;
+  }
+  snapshot();
+  list.push(name);
+  msg.textContent = "";
+  render();
+}
+
+function el(id) { return document.getElementById(id); }
+function renderSlots(side) {
+  const picks = current[side + "_picks"];
+  let html = "";
+  for (let i = 0; i < 5; i++) {
+    if (picks[i]) {
+      const c = POOL[picks[i]];
+      html += '<div class="slot filled">' + c.name +
+        ' <span class="roles">' + c.roles.join(" / ") + "</span></div>";
+    } else {
+      html += '<div class="slot">Pick ' + (i + 1) + "</div>";
+    }
+  }
+  el(side + "-picks").innerHTML = html;
+  const bans = current[side + "_bans"];
+  el(side + "-bans").innerHTML = "Bans: " + (bans.length
+    ? bans.map(b => '<span class="ban">' + b + "</span>").join("")
+    : "none yet");
+}
+function renderGrid() {
+  const q = el("search").value.trim().toLowerCase();
+  const locked = fearlessLocked();
+  const stateOf = name => {
+    if (locked.has(name)) return ["locked", "Fearless locked", "lock"];
+    if (current.blue_picks.includes(name)) return ["used", "Blue pick", "blue"];
+    if (current.red_picks.includes(name)) return ["used", "Red pick", "red"];
+    if (current.blue_bans.includes(name)) return ["used", "Blue ban", "blue"];
+    if (current.red_bans.includes(name)) return ["used", "Red ban", "red"];
+    return ["", "", ""];
+  };
+  let html = "";
+  for (const c of window.CHAMPIONS) {
+    if (roleFilter && !c.roles.includes(roleFilter)) continue;
+    if (q && !c.name.toLowerCase().includes(q)) continue;
+    const [cls, label, labelCls] = stateOf(c.name);
+    html += '<button class="tile ' + cls + '" data-name="' +
+      c.name.replace(/"/g, "&quot;") + '">' +
+      '<div class="name">' + c.name + "</div>" +
+      '<div class="meta">' + c.roles.join(" / ") +
+      ' · <span class="power">power ' + c.power.toFixed(2) + "</span><br>" +
+      c.tags.join(", ") + "</div>" +
+      (label ? '<div class="state ' + labelCls + '">' + label + "</div>" : "") +
+      "</button>";
+  }
+  el("grid").innerHTML = html || '<p class="sub">No champions match.</p>';
+  for (const tile of document.querySelectorAll(".tile"))
+    tile.addEventListener("click", () => tryAction(tile.dataset.name));
+}
+function renderDepth() {
+  const byRole = availableByRole(), left = gamesRemaining();
+  let html = "";
+  for (const role of ROLES) {
+    const depth = byRole[role].length;
+    const cls = depth < left ? "dry" : depth < 2 * left ? "thin" : "";
+    const pct = Math.min(100, depth * 4);
+    html += '<div class="depth ' + cls + '"><div class="row"><span>' +
+      role + "</span><span>" + depth + " left</span></div>" +
+      '<div class="track"><div class="fill" style="width:' + pct +
+      '%"></div></div></div>';
+  }
+  el("depth").innerHTML = html;
+  const warns = roleWarnings();
+  el("warnings").innerHTML = warns.map(w =>
+    '<div class="warn">Warning: ' + w + "</div>").join("");
+}
+function renderRecs(id, rows) {
+  el(id).innerHTML = rows.map(([score, name, reasons]) =>
+    '<div class="rec"><div class="head"><span>' + name +
+    ' <span style="color:var(--muted)">' + POOL[name].roles.join(" / ") +
+    '</span></span><span class="score">' + score.toFixed(3) +
+    '</span></div><div class="why">' + reasons.join("; ") +
+    "</div></div>").join("");
+}
+function render() {
+  const locked = fearlessLocked().size;
+  const done = games.length >= bestOf;
+  el("status").innerHTML = done
+    ? "<b>Series complete.</b> " + locked + " champions were fearless " +
+      "locked across " + bestOf + " games."
+    : "Game <b>" + (games.length + 1) + "</b> of best of " + bestOf +
+      ". Fearless locked: <b>" + locked + "</b> champions. " +
+      "Pool available: <b>" + available().length + "</b>.";
+  el("finish").disabled = done ||
+    current.blue_picks.length < 5 || current.red_picks.length < 5;
+  el("rec-pick-title").textContent = "Top picks for " + team;
+  el("rec-ban-title").textContent = "Top bans for " + team;
+  renderSlots("blue");
+  renderSlots("red");
+  renderGrid();
+  renderDepth();
+  renderRecs("rec-picks", recommendPick(team, 5));
+  renderRecs("rec-bans", recommendBan(team, 5));
+}
+
+document.querySelectorAll("[data-bo]").forEach(btn =>
+  btn.addEventListener("click", () => {
+    bestOf = parseInt(btn.dataset.bo, 10);
+    document.querySelectorAll("[data-bo]").forEach(b =>
+      b.classList.toggle("on", b === btn));
+    games = []; current = freshGame(); history = [];
+    el("message").textContent = "";
+    render();
+  }));
+el("team-blue").addEventListener("click", () => {
+  team = "blue";
+  el("team-blue").classList.add("on");
+  el("team-red").classList.remove("on");
+  render();
+});
+el("team-red").addEventListener("click", () => {
+  team = "red";
+  el("team-red").classList.add("on");
+  el("team-blue").classList.remove("on");
+  render();
+});
+el("act-pick").addEventListener("click", () => {
+  action = "pick";
+  el("act-pick").classList.add("on");
+  el("act-ban").classList.remove("on");
+});
+el("act-ban").addEventListener("click", () => {
+  action = "ban";
+  el("act-ban").classList.add("on");
+  el("act-pick").classList.remove("on");
+});
+el("undo").addEventListener("click", () => {
+  const prev = history.pop();
+  if (!prev) return;
+  const state = JSON.parse(prev);
+  games = state.games; current = state.current;
+  el("message").textContent = "";
+  render();
+});
+el("reset-game").addEventListener("click", () => {
+  snapshot();
+  current = freshGame();
+  el("message").textContent = "";
+  render();
+});
+el("finish").addEventListener("click", () => {
+  if (current.blue_picks.length < 5 || current.red_picks.length < 5) {
+    el("message").textContent =
+      "Both teams need 5 picks to finish a game.";
+    return;
+  }
+  snapshot();
+  games.push(current);
+  current = freshGame();
+  el("message").textContent = "";
+  render();
+});
+el("reset-series").addEventListener("click", () => {
+  games = []; current = freshGame(); history = [];
+  el("message").textContent = "";
+  render();
+});
+el("search").addEventListener("input", renderGrid);
+document.querySelectorAll("#role-filter button").forEach(btn =>
+  btn.addEventListener("click", () => {
+    roleFilter = btn.dataset.role;
+    document.querySelectorAll("#role-filter button").forEach(b =>
+      b.classList.toggle("on", b === btn));
+    renderGrid();
+  }));
+
+render();
+</script>
+</body>
+</html>
