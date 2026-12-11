@@ -116,6 +116,12 @@ browser draft board in app/ with pick and ban actions for both
 teams, role depth panel, warnings, recommendations with reasons,
 and game advance that locks picks for both teams.
 
-Next: further Junie sessions under the committed guidelines, GRID
-priors locally if used and never committed, demo video under 3
-minutes, public repo, Devpost submission before 12 January.
+Done since: three further Junie sessions on 11 December 2026
+(save and load, pool depth data, explainable breakdowns, 64 tests
+passing), public repo with live GitHub Pages board, screen capture
+demo video under 3 minutes with voiceover and captions, and a
+Devpost entry draft in DEVPOST_DRAFT.md.
+
+Next: entrant uploads the demo video, adds the video link to the
+Devpost draft, and submits before 12 January 2027, 20:00 WAT. GRID
+priors locally if used and never committed.
