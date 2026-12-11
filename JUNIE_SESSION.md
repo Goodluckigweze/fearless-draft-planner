@@ -31,3 +31,9 @@ engine rules so illegal files are refused), exports in
 fearless/__init__.py, and tests/test_persistence.py. Suite went
 from 25 tests before to 41 after, all passing. Engine legality
 rules and scoring weights were not changed.
+
+Third session, 11 December 2026: Junie added pool depth
+visualisation data in fearless/depth.py (per role available and
+locked counts, dry, thin or healthy status, bar fraction and top
+available champions), the package export, and tests/test_depth.py.
+Suite went from 41 tests before to 52 after, all passing.
