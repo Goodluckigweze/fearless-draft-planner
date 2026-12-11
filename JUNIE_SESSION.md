@@ -24,3 +24,10 @@ Acceptance: new tests pass, all 18 existing tests still pass, demo
 still runs, and the commit message names Junie as the author tool
 with the date. Then update the JetBrains section of README.md and
 SPEC.md to state exactly what Junie produced.
+
+Second session, 11 December 2026: Junie added series save and load
+in fearless/persistence.py (JSON, load replays drafts through the
+engine rules so illegal files are refused), exports in
+fearless/__init__.py, and tests/test_persistence.py. Suite went
+from 25 tests before to 41 after, all passing. Engine legality
+rules and scoring weights were not changed.

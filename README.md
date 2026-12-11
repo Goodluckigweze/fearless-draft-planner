@@ -26,7 +26,7 @@ that is fearless locked.
 
 1. Clone the repo and open it in PyCharm. The committed .idea project
    loads as a Python 3.12 module.
-2. Run the tests: `python -m pytest tests/ -q`. Twenty five tests cover
+2. Run the tests: `python -m pytest tests/ -q`. Forty one tests cover
    Fearless locking for both teams, bans not carrying over, duplicate
    refusal, spend cost rising as depth falls, recommendation
    legality, the full roster pool, and the web UI data export.
@@ -56,6 +56,17 @@ print(export_series_plan(series, side="blue"))
 
 The export includes current picks and bans, Fearless locks, available
 role depth and warnings, and up to three reasoned picks and bans.
+
+A series can be saved mid draft and loaded later, with Fearless locks
+intact. Loading replays every draft through the engine rules, so a
+tampered file that re-picks a locked champion is refused:
+
+```python
+from fearless import save_series, load_series
+
+save_series(series, "series.json")
+series = load_series("series.json")
+```
 
 ## How recommendations work
 
@@ -99,7 +110,9 @@ and the usage notes above. The suite went from 18 tests before the
 session to 25 after, all passing, and demo.py still runs. Engine
 legality rules and scoring weights were not changed. SPEC.md
 states what was built where, with no claim beyond what actually
-happened.
+happened. A second Junie session on 11 December 2026 added series
+save and load in fearless/persistence.py with tests in
+tests/test_persistence.py, taking the suite from 25 tests to 41.
 
 ## License
 
