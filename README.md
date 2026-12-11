@@ -26,7 +26,7 @@ that is fearless locked.
 
 1. Clone the repo and open it in PyCharm. The committed .idea project
    loads as a Python 3.12 module.
-2. Run the tests: `python -m pytest tests/ -q`. Eighteen tests cover
+2. Run the tests: `python -m pytest tests/ -q`. Twenty five tests cover
    Fearless locking for both teams, bans not carrying over, duplicate
    refusal, spend cost rising as depth falls, recommendation
    legality, the full roster pool, and the web UI data export.
