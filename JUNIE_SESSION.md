@@ -49,3 +49,7 @@ comparisons matched the previous scorer exactly.
 Fifth session, 11 December 2026: Junie added validated champion data profiles for all 173 champions in fearless/profiles.py, joined from the cached Data Dragon file only (class tags, info ratings, partype, base stats and growth, with derived damage type, range class and scaling label documented as heuristics, not pro stats), plus tests in tests/test_profiles.py. Suite went
 from 64 tests before to 107 after, all passing. Engine legality
 rules and scoring weights were not changed.
+
+Sixth session, 11 December 2026: Junie added a counter and synergy data layer in fearless/matchups.py, derived transparently from draft tags and Data Dragon profile fields with plain word reasons, labelled in code as a heuristic and not pro match statistics or GRID data, plus tests in tests/test_matchups.py. Suite went
+from 107 tests before to 135 after, all passing. Engine legality
+rules and scoring weights were not changed.
