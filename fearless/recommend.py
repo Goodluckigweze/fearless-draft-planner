@@ -28,7 +28,7 @@ def _tags_of(series, names):
     return tags
 
 
-def recommend_pick(series, side, role=None, top=5):
+def _pick_context(series, side):
     ours = series.current.blue_picks if side == "blue" else series.current.red_picks
     theirs = series.current.red_picks if side == "blue" else series.current.blue_picks
     our_tags = _tags_of(series, ours)
@@ -37,35 +37,58 @@ def recommend_pick(series, side, role=None, top=5):
     answer_tags = set()
     for t in their_tags:
         answer_tags.update(ANSWERS.get(t, []))
+    return missing, answer_tags
+
+
+def _score_pick(series, name, missing, answer_tags):
+    champ = series.pool[name]
+    reasons = [f"patch power {champ.power:.2f}"]
+    score = champ.power
+    fit = [t for t in missing if t in champ.tags]
+    fit_bonus = 0.06 * len(fit)
+    if fit:
+        score += fit_bonus
+        reasons.append("fills missing " + ", ".join(fit))
+    counter = [t for t in answer_tags if t in champ.tags]
+    counter_bonus = 0.05 * len(counter)
+    if counter:
+        score += counter_bonus
+        reasons.append("answers their draft with " + ", ".join(counter))
+    cost = series.spend_cost(name)
+    penalty = 0.10 * cost
+    score -= penalty
+    if cost >= 0.5:
+        reasons.append(
+            f"spend warning: scarce role depth, cost {cost} for later games")
+    elif cost <= 0.25:
+        reasons.append("cheap to spend, role depth is healthy")
+    flex_bonus = 0.0
+    if "flex" in champ.tags:
+        flex_bonus = 0.02
+        score += flex_bonus
+        reasons.append("flex pick, hides our lane assignment")
+    breakdown = {
+        "power": champ.power,
+        "composition_fit_bonus": fit_bonus,
+        "counter_bonus": counter_bonus,
+        "flex_bonus": flex_bonus,
+        "spend_cost": cost,
+        "spend_penalty": penalty,
+        "total_score": round(score, 3),
+    }
+    return breakdown, reasons
+
+
+def recommend_pick(series, side, role=None, top=5):
+    missing, answer_tags = _pick_context(series, side)
 
     scored = []
     for name in series.available():
         champ = series.pool[name]
         if role and role not in champ.roles:
             continue
-        reasons = []
-        score = champ.power
-        reasons.append(f"patch power {champ.power:.2f}")
-        fit = [t for t in missing if t in champ.tags]
-        if fit:
-            score += 0.06 * len(fit)
-            reasons.append("fills missing " + ", ".join(fit))
-        counter = [t for t in answer_tags if t in champ.tags]
-        if counter:
-            score += 0.05 * len(counter)
-            reasons.append("answers their draft with " + ", ".join(counter))
-        cost = series.spend_cost(name)
-        penalty = 0.10 * cost
-        score -= penalty
-        if cost >= 0.5:
-            reasons.append(
-                f"spend warning: scarce role depth, cost {cost} for later games")
-        elif cost <= 0.25:
-            reasons.append("cheap to spend, role depth is healthy")
-        if "flex" in champ.tags:
-            score += 0.02
-            reasons.append("flex pick, hides our lane assignment")
-        scored.append((round(score, 3), name, reasons))
+        breakdown, reasons = _score_pick(series, name, missing, answer_tags)
+        scored.append((breakdown["total_score"], name, reasons))
     scored.sort(reverse=True)
     return scored[:top]
 

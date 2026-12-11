@@ -36,7 +36,7 @@ Stage 2 is five equally weighted criteria.
 
 Technological Implementation. A tested rules engine, not a mockup.
 Fearless legality, spend cost model, composition and counter scoring,
-52 tests green, covering the engine, the full roster pool and the
+64 tests green, covering the engine, the full roster pool and the
 web UI data export. The browser board ports the same engine and
 scoring weights to JavaScript.
 
@@ -86,7 +86,7 @@ development runs with Junie under the committed guidelines, and
 this section names exactly what Junie produced, with dates. A second
 Junie session on 11 December 2026 added JSON series save and load
 (fearless/persistence.py) with validation on load and 16 tests,
-taking the suite from 25 to 41 passing. A third Junie session the same day added pool depth visualisation data (fearless/depth.py) with 11 tests, taking the suite to 52 passing. That
+taking the suite from 25 to 41 passing. A third Junie session the same day added pool depth visualisation data (fearless/depth.py) with 11 tests, taking the suite to 52 passing. A fourth Junie session the same day added explainable pick breakdowns (fearless/explain.py) with 12 tests, taking the suite to 64 passing. That
 sequence is what makes Stage 1 pass truthfully.
 
 ## Data sources, free and public only
@@ -110,7 +110,7 @@ No money is spent anywhere in this build.
 
 ## Roadmap to submission
 
-Done: engine, recommendations, series plan, demo, 52 tests, PyCharm
+Done: engine, recommendations, series plan, demo, 64 tests, PyCharm
 and Junie project files, full 173 champion roster from Data Dragon,
 browser draft board in app/ with pick and ban actions for both
 teams, role depth panel, warnings, recommendations with reasons,

@@ -37,3 +37,11 @@ visualisation data in fearless/depth.py (per role available and
 locked counts, dry, thin or healthy status, bar fraction and top
 available champions), the package export, and tests/test_depth.py.
 Suite went from 41 tests before to 52 after, all passing.
+
+Fourth session, 11 December 2026: Junie added explainable pick
+breakdowns in fearless/explain.py (legality and refusal reasons,
+score components that total to the recommend_pick score, plain
+word reasons), refactored recommend.py to share the scorer without
+changing weights, and added tests/test_explain.py. Suite went from
+52 tests before to 64 after, all passing, and 600 recommendation
+comparisons matched the previous scorer exactly.
