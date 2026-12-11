@@ -45,6 +45,18 @@ board is plain HTML, CSS and JavaScript with the champion data in
 `app/champions.js`, generated from the Python pool by
 `scripts/export_app_data.py`.
 
+To share a plain-text plan for either side from Python:
+
+```python
+from fearless import Series, export_series_plan
+
+series = Series(best_of=5)
+print(export_series_plan(series, side="blue"))
+```
+
+The export includes current picks and bans, Fearless locks, available
+role depth and warnings, and up to three reasoned picks and bans.
+
 ## How recommendations work
 
 Score combines patch power prior, composition fit (tags the draft
@@ -78,11 +90,16 @@ The repository carries a committed .idea PyCharm project and
 codes issued at registration (All Products Pack plus AI Ultimate)
 were redeemed on 11 December 2026 and the licence agreement signed
 the same day. Junie CLI 26.12.1 was installed from the official
-JetBrains installer on 11 December 2026. Junie has not written code
-in this repo yet: its first session needs authentication against
-the entrant's JetBrains account. JUNIE_SESSION.md holds the exact
-bounded task for that session. SPEC.md states what was built where,
-with no claim beyond what actually happened.
+JetBrains installer on 11 December 2026. Its first build session
+ran that evening, authenticated against the entrant's JetBrains
+account, on the bounded task in JUNIE_SESSION.md. Junie produced
+the series plan export in fearless/export.py, its tests in
+tests/test_export.py, the package export in fearless/__init__.py
+and the usage notes above. The suite went from 18 tests before the
+session to 25 after, all passing, and demo.py still runs. Engine
+legality rules and scoring weights were not changed. SPEC.md
+states what was built where, with no claim beyond what actually
+happened.
 
 ## License
 

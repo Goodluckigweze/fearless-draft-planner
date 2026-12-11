@@ -72,12 +72,19 @@ were redeemed on 11 December 2026, All Products Pack first because
 AI Ultimate needs an IDE licence to activate, and the licence
 agreement was signed the same day. Junie CLI 26.12.1 was installed
 from the official JetBrains installer that evening. Its first
-build session is prepared in JUNIE_SESSION.md and waits on
-authentication against the entrant's JetBrains account. From that
-session onward, development runs with Junie under the committed
-guidelines, and this section will be updated to name exactly what
-Junie produced, with dates. That sequence is what makes Stage 1
-pass truthfully.
+build session ran on 11 December 2026, authenticated against the
+entrant's JetBrains account, on the bounded task prepared in
+JUNIE_SESSION.md. Junie produced the series plan export in
+fearless/export.py, covering locked champions, pool depth by role
+with dry and thin warnings, and the top three pick and ban
+suggestions with reasons, plus tests in tests/test_export.py, the
+package export in fearless/__init__.py and README usage notes.
+The suite went from 18 tests before the session to 25 after, all
+passing, and demo.py still runs. Engine legality rules and
+scoring weights were not changed. From that session onward,
+development runs with Junie under the committed guidelines, and
+this section names exactly what Junie produced, with dates. That
+sequence is what makes Stage 1 pass truthfully.
 
 ## Data sources, free and public only
 
@@ -100,13 +107,12 @@ No money is spent anywhere in this build.
 
 ## Roadmap to submission
 
-Done: engine, recommendations, series plan, demo, 18 tests, PyCharm
+Done: engine, recommendations, series plan, demo, 25 tests, PyCharm
 and Junie project files, full 173 champion roster from Data Dragon,
 browser draft board in app/ with pick and ban actions for both
 teams, role depth panel, warnings, recommendations with reasons,
 and game advance that locks picks for both teams.
 
-Next: redeem the JetBrains codes and build inside PyCharm with Junie
-under the committed guidelines, GRID priors locally if used and
-never committed, demo video under 3 minutes, public repo, Devpost
-submission before 12 January.
+Next: further Junie sessions under the committed guidelines, GRID
+priors locally if used and never committed, demo video under 3
+minutes, public repo, Devpost submission before 12 January.

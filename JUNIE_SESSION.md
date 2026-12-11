@@ -1,13 +1,16 @@
 # Junie task brief: first genuine Junie build session
 
 Prepared 2026-12-11. Junie CLI 26.12.1 (4289.3) is installed on the
-build machine from the official JetBrains installer. Running a task
-needs authentication tied to the entrant's JetBrains account, which
-holds the All Products Pack and AI Ultimate licences redeemed on
-11 December 2026. Until that sign in happens, Junie has not written
-any code in this repository, and the README and SPEC say so.
+build machine from the official JetBrains installer. The session
+ran on 11 December 2026, authenticated against the entrant's
+JetBrains account, which holds the All Products Pack and AI
+Ultimate licences redeemed that day. Junie produced
+fearless/export.py, tests/test_export.py, the package export in
+fearless/__init__.py and README usage notes. The suite went from
+18 tests before to 25 after, all passing, demo still runs, and
+engine legality rules and scoring weights were not changed.
 
-Once authenticated, run this bounded task from the repo root:
+The bounded task that ran, from the repo root:
 
     junie --trust-project "Read .junie/guidelines.md first. Add a
     series plan export: a function in fearless/ that renders the
