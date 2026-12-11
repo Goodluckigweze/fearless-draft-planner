@@ -5,3 +5,4 @@ from .explain import explain_pick
 from .export import export_series_plan
 from .persistence import save_series, load_series
 from .depth import pool_depth
+from .profiles import ProfileCacheError, load_profiles

@@ -26,7 +26,7 @@ that is fearless locked.
 
 1. Clone the repo and open it in PyCharm. The committed .idea project
    loads as a Python 3.12 module.
-2. Run the tests: `python -m pytest tests/ -q`. Sixty four tests cover
+2. Run the tests: `python -m pytest tests/ -q`. One hundred and seven tests cover
    Fearless locking for both teams, bans not carrying over, duplicate
    refusal, spend cost rising as depth falls, recommendation
    legality, the full roster pool, and the web UI data export.
@@ -112,7 +112,7 @@ legality rules and scoring weights were not changed. SPEC.md
 states what was built where, with no claim beyond what actually
 happened. A second Junie session on 11 December 2026 added series
 save and load in fearless/persistence.py with tests in
-tests/test_persistence.py, taking the suite from 25 tests to 41. A third Junie session the same day added pool depth visualisation data in fearless/depth.py with tests in tests/test_depth.py, taking the suite from 41 tests to 52. A fourth Junie session the same day added explainable pick breakdowns in fearless/explain.py with tests in tests/test_explain.py, taking the suite from 52 tests to 64, with scoring verified unchanged against the previous scorer.
+tests/test_persistence.py, taking the suite from 25 tests to 41. A third Junie session the same day added pool depth visualisation data in fearless/depth.py with tests in tests/test_depth.py, taking the suite from 41 tests to 52. A fourth Junie session the same day added explainable pick breakdowns in fearless/explain.py with tests in tests/test_explain.py, taking the suite from 52 tests to 64, with scoring verified unchanged against the previous scorer. A fifth Junie session the same day added validated champion data profiles for all 173 champions in fearless/profiles.py, joined from the cached Data Dragon file only (class tags, info ratings, partype, base stats and growth, with derived damage type, range class and scaling label documented as heuristics, not pro stats), plus tests in tests/test_profiles.py, taking the suite from 64 tests to 107.
 
 ## License
 

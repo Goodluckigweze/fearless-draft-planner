@@ -45,3 +45,7 @@ word reasons), refactored recommend.py to share the scorer without
 changing weights, and added tests/test_explain.py. Suite went from
 52 tests before to 64 after, all passing, and 600 recommendation
 comparisons matched the previous scorer exactly.
+
+Fifth session, 11 December 2026: Junie added validated champion data profiles for all 173 champions in fearless/profiles.py, joined from the cached Data Dragon file only (class tags, info ratings, partype, base stats and growth, with derived damage type, range class and scaling label documented as heuristics, not pro stats), plus tests in tests/test_profiles.py. Suite went
+from 64 tests before to 107 after, all passing. Engine legality
+rules and scoring weights were not changed.
