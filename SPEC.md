@@ -36,7 +36,7 @@ Stage 2 is five equally weighted criteria.
 
 Technological Implementation. A tested rules engine, not a mockup.
 Fearless legality, spend cost model, composition and counter scoring,
-158 tests green, covering the engine, the full roster pool and the
+161 tests green, covering the engine, the full roster pool and the
 web UI data export. The browser board ports the same engine and
 scoring weights to JavaScript.
 
@@ -86,7 +86,7 @@ development runs with Junie under the committed guidelines, and
 this section names exactly what Junie produced, with dates. A second
 Junie session on 11 December 2026 added JSON series save and load
 (fearless/persistence.py) with validation on load and 16 tests,
-taking the suite from 25 to 41 passing. A third Junie session the same day added pool depth visualisation data (fearless/depth.py) with 11 tests, taking the suite to 52 passing. A fourth Junie session the same day added explainable pick breakdowns (fearless/explain.py) with 12 tests, taking the suite to 64 passing.  A fifth Junie session the same day added validated champion data profiles for all 173 champions in fearless/profiles.py, joined from the cached Data Dragon file only (class tags, info ratings, partype, base stats and growth, with derived damage type, range class and scaling label documented as heuristics, not pro stats), plus tests in tests/test_profiles.py, taking the suite to 107 passing.  A sixth Junie session the same day added a counter and synergy data layer in fearless/matchups.py, derived transparently from draft tags and Data Dragon profile fields with plain word reasons, labelled in code as a heuristic and not pro match statistics or GRID data, plus tests in tests/test_matchups.py, taking the suite to 135 passing.  A seventh Junie session the same day added series analytics in fearless/analytics.py, a deterministic pool exhaustion forecast by role across the remaining games with worst case and expected case, thin and dry game numbers, plain word warnings and stated assumptions, plus a heuristic damage and range balance forecast from the champion profiles, with tests in tests/test_analytics.py, taking the suite to 158 passing. That
+taking the suite from 25 to 41 passing. A third Junie session the same day added pool depth visualisation data (fearless/depth.py) with 11 tests, taking the suite to 52 passing. A fourth Junie session the same day added explainable pick breakdowns (fearless/explain.py) with 12 tests, taking the suite to 64 passing.  A fifth Junie session the same day added validated champion data profiles for all 173 champions in fearless/profiles.py, joined from the cached Data Dragon file only (class tags, info ratings, partype, base stats and growth, with derived damage type, range class and scaling label documented as heuristics, not pro stats), plus tests in tests/test_profiles.py, taking the suite to 107 passing.  A sixth Junie session the same day added a counter and synergy data layer in fearless/matchups.py, derived transparently from draft tags and Data Dragon profile fields with plain word reasons, labelled in code as a heuristic and not pro match statistics or GRID data, plus tests in tests/test_matchups.py, taking the suite to 135 passing.  A seventh Junie session the same day added series analytics in fearless/analytics.py, a deterministic pool exhaustion forecast by role across the remaining games with worst case and expected case, thin and dry game numbers, plain word warnings and stated assumptions, plus a heuristic damage and range balance forecast from the champion profiles, with tests in tests/test_analytics.py, taking the suite to 158 passing.  A eighth Junie session the same day added browser board data wiring: profile fields (damage type, range class, scaling, class tags) exported for all 173 champions into app/champions.js and app/champions.json and shown on the board, browser series save and load with localStorage and JSON export and import validated against Fearless rules, and a next game depth forecast line per role, with tests in tests/test_app_export.py and Node syntax and DOM simulation checks (no headless browser visual check), taking the suite to 161 passing. That
 sequence is what makes Stage 1 pass truthfully.
 
 ## Data sources, free and public only
@@ -110,14 +110,14 @@ No money is spent anywhere in this build.
 
 ## Roadmap to submission
 
-Done: engine, recommendations, series plan, demo, 158 tests, PyCharm
+Done: engine, recommendations, series plan, demo, 161 tests, PyCharm
 and Junie project files, full 173 champion roster from Data Dragon,
 browser draft board in app/ with pick and ban actions for both
 teams, role depth panel, warnings, recommendations with reasons,
 and game advance that locks picks for both teams.
 
 Done since: three further Junie sessions on 11 December 2026
-(save and load, pool depth data, explainable breakdowns, 158 tests
+(save and load, pool depth data, explainable breakdowns, 161 tests
 passing), public repo with live GitHub Pages board, screen capture
 demo video under 3 minutes with voiceover and captions, and a
 Devpost entry draft in DEVPOST_DRAFT.md.

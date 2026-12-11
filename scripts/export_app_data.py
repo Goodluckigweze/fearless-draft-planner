@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from fearless.champions import POOL
+from fearless.profiles import ProfileCacheError, load_profiles
 from fearless.roster import load_full_pool
 
 APP_DIR = os.path.join(os.path.dirname(__file__), "..", "app")
@@ -19,15 +20,24 @@ APP_DIR = os.path.join(os.path.dirname(__file__), "..", "app")
 
 def champion_rows(pool=None):
     pool = pool or load_full_pool()
+    try:
+        profiles = load_profiles()
+    except ProfileCacheError:
+        profiles = {}
     rows = []
     for champ in sorted(pool.values(), key=lambda c: c.name):
-        rows.append({
+        row = {
             "name": champ.name,
             "roles": list(champ.roles),
             "tags": sorted(champ.tags),
             "power": champ.power,
             "curated": champ.name in POOL,
-        })
+        }
+        profile = profiles.get(champ.name)
+        if profile:
+            row.update({field: profile[field] for field in
+                        ("damage_type", "range_class", "scaling", "class_tags")})
+        rows.append(row)
     return rows
 
 

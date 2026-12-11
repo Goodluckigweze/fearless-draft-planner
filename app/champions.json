@@ -9,7 +9,13 @@
    "scaling"
   ],
   "power": 0.72,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Ahri",
@@ -21,7 +27,14 @@
    "pick"
   ],
   "power": 0.74,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Assassin"
+  ]
  },
  {
   "name": "Akali",
@@ -35,7 +48,13 @@
    "pick"
   ],
   "power": 0.63,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Akshan",
@@ -50,7 +69,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Alistar",
@@ -63,7 +89,14 @@
    "peel"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Ambessa",
@@ -76,7 +109,14 @@
    "flex"
   ],
   "power": 0.69,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Amumu",
@@ -92,7 +132,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Anivia",
@@ -104,7 +151,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Annie",
@@ -120,7 +173,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Aphelios",
@@ -131,7 +191,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Ashe",
@@ -145,7 +211,14 @@
    "pick"
   ],
   "power": 0.68,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Support"
+  ]
  },
  {
   "name": "Aurelion Sol",
@@ -157,7 +230,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Aurora",
@@ -170,7 +249,14 @@
    "pick"
   ],
   "power": 0.66,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Assassin"
+  ]
  },
  {
   "name": "Azir",
@@ -183,7 +269,14 @@
    "waveclear"
   ],
   "power": 0.69,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "late",
+  "class_tags": [
+   "Mage",
+   "Marksman"
+  ]
  },
  {
   "name": "Bard",
@@ -197,7 +290,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Bel'Veth",
@@ -208,7 +308,13 @@
    "dive"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Blitzcrank",
@@ -222,7 +328,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Brand",
@@ -238,7 +351,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Braum",
@@ -250,7 +370,14 @@
    "peel"
   ],
   "power": 0.63,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Briar",
@@ -262,7 +389,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Caitlyn",
@@ -274,7 +408,13 @@
    "poke"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Camille",
@@ -286,7 +426,14 @@
    "split"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Cassiopeia",
@@ -300,7 +447,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Cho'Gath",
@@ -316,7 +469,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Mage"
+  ]
  },
  {
   "name": "Corki",
@@ -330,7 +490,14 @@
    "scaling"
   ],
   "power": 0.62,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Darius",
@@ -343,7 +510,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Diana",
@@ -357,7 +531,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Dr. Mundo",
@@ -372,7 +553,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Draven",
@@ -383,7 +571,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Ekko",
@@ -399,7 +593,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Elise",
@@ -413,7 +614,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Evelynn",
@@ -427,7 +635,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Ezreal",
@@ -439,7 +654,14 @@
    "scaling"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Fiddlesticks",
@@ -455,7 +677,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Fiora",
@@ -467,7 +696,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Fizz",
@@ -479,7 +715,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin",
+   "Fighter"
+  ]
  },
  {
   "name": "Galio",
@@ -495,7 +738,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Mage"
+  ]
  },
  {
   "name": "Gangplank",
@@ -506,7 +756,13 @@
    "dive"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Garen",
@@ -519,7 +775,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Gnar",
@@ -531,7 +794,14 @@
    "frontline"
   ],
   "power": 0.62,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Gragas",
@@ -546,7 +816,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Mage"
+  ]
  },
  {
   "name": "Graves",
@@ -557,7 +834,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Gwen",
@@ -570,7 +853,13 @@
    "flex"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Hecarim",
@@ -583,7 +872,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Heimerdinger",
@@ -599,7 +895,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Hwei",
@@ -615,7 +918,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Illaoi",
@@ -628,7 +938,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Irelia",
@@ -642,7 +959,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Ivern",
@@ -656,7 +980,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Janna",
@@ -670,7 +1001,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Jarvan IV",
@@ -683,7 +1021,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Jax",
@@ -697,7 +1042,13 @@
    "split"
   ],
   "power": 0.66,
-  "curated": true
+  "curated": true,
+  "damage_type": "mixed",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Jayce",
@@ -711,7 +1062,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Marksman"
+  ]
  },
  {
   "name": "Jhin",
@@ -724,7 +1082,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Jinx",
@@ -736,7 +1101,13 @@
    "scaling"
   ],
   "power": 0.66,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "K'Sante",
@@ -748,7 +1119,14 @@
    "peel"
   ],
   "power": 0.68,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Kai'Sa",
@@ -760,7 +1138,14 @@
    "scaling"
   ],
   "power": 0.73,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Kalista",
@@ -771,7 +1156,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "late",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Karma",
@@ -785,7 +1176,14 @@
    "protect"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Karthus",
@@ -799,7 +1197,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Kassadin",
@@ -813,7 +1217,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Katarina",
@@ -827,7 +1238,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Kayle",
@@ -842,7 +1260,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Kayn",
@@ -854,7 +1279,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Kennen",
@@ -866,7 +1298,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Kha'Zix",
@@ -878,7 +1316,13 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Kindred",
@@ -890,7 +1334,13 @@
    "scaling"
   ],
   "power": 0.6,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Kled",
@@ -901,7 +1351,13 @@
    "dive"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Kog'Maw",
@@ -914,7 +1370,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "LeBlanc",
@@ -928,7 +1391,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Lee Sin",
@@ -940,7 +1410,14 @@
    "pick"
   ],
   "power": 0.63,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Leona",
@@ -952,7 +1429,14 @@
    "frontline"
   ],
   "power": 0.68,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Lillia",
@@ -965,7 +1449,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Mage"
+  ]
  },
  {
   "name": "Lissandra",
@@ -977,7 +1468,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Locke",
@@ -991,7 +1488,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Lucian",
@@ -1002,7 +1506,14 @@
    "early"
   ],
   "power": 0.66,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Lulu",
@@ -1014,7 +1525,14 @@
    "protect"
   ],
   "power": 0.67,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Lux",
@@ -1030,7 +1548,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Malphite",
@@ -1044,7 +1569,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Mage"
+  ]
  },
  {
   "name": "Malzahar",
@@ -1056,7 +1588,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Maokai",
@@ -1072,7 +1610,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Master Yi",
@@ -1084,7 +1629,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Mel",
@@ -1100,7 +1652,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Milio",
@@ -1112,7 +1671,14 @@
    "protect"
   ],
   "power": 0.63,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Miss Fortune",
@@ -1124,7 +1690,14 @@
    "waveclear"
   ],
   "power": 0.63,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Mordekaiser",
@@ -1137,7 +1710,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Mage"
+  ]
  },
  {
   "name": "Morgana",
@@ -1153,7 +1733,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Naafiri",
@@ -1167,7 +1754,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Fighter"
+  ]
  },
  {
   "name": "Nami",
@@ -1181,7 +1775,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Nasus",
@@ -1194,7 +1795,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Nautilus",
@@ -1207,7 +1815,14 @@
    "pick"
   ],
   "power": 0.72,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Neeko",
@@ -1221,7 +1836,14 @@
    "pick"
   ],
   "power": 0.66,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Nidalee",
@@ -1235,7 +1857,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Mage"
+  ]
  },
  {
   "name": "Nilah",
@@ -1247,7 +1876,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Nocturne",
@@ -1259,7 +1895,14 @@
    "pick"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Nunu & Willump",
@@ -1273,7 +1916,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Mage"
+  ]
  },
  {
   "name": "Olaf",
@@ -1288,7 +1938,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Orianna",
@@ -1301,7 +1958,14 @@
    "waveclear"
   ],
   "power": 0.7,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Ornn",
@@ -1314,7 +1978,13 @@
    "scaling"
   ],
   "power": 0.67,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank"
+  ]
  },
  {
   "name": "Pantheon",
@@ -1328,7 +1998,14 @@
    "pick"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Poppy",
@@ -1343,7 +2020,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Pyke",
@@ -1357,7 +2041,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Assassin"
+  ]
  },
  {
   "name": "Qiyana",
@@ -1371,7 +2062,13 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Quinn",
@@ -1386,7 +2083,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Rakan",
@@ -1398,7 +2102,13 @@
    "engage"
   ],
   "power": 0.7,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Support"
+  ]
  },
  {
   "name": "Rammus",
@@ -1410,7 +2120,13 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank"
+  ]
  },
  {
   "name": "Rek'Sai",
@@ -1423,7 +2139,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Rell",
@@ -1439,7 +2162,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Renata Glasc",
@@ -1452,7 +2182,14 @@
    "waveclear"
   ],
   "power": 0.61,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Renekton",
@@ -1464,7 +2201,14 @@
    "early"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Rengar",
@@ -1478,7 +2222,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin",
+   "Fighter"
+  ]
  },
  {
   "name": "Riven",
@@ -1490,7 +2241,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Rumble",
@@ -1504,7 +2262,14 @@
    "waveclear"
   ],
   "power": 0.68,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Mage"
+  ]
  },
  {
   "name": "Ryze",
@@ -1516,7 +2281,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Samira",
@@ -1529,7 +2300,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Sejuani",
@@ -1541,7 +2319,13 @@
    "frontline"
   ],
   "power": 0.7,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Tank"
+  ]
  },
  {
   "name": "Senna",
@@ -1556,7 +2340,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Support",
+   "Marksman"
+  ]
  },
  {
   "name": "Seraphine",
@@ -1572,7 +2363,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Sett",
@@ -1587,7 +2385,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Shaco",
@@ -1599,7 +2404,13 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Shen",
@@ -1613,7 +2424,13 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank"
+  ]
  },
  {
   "name": "Shyvana",
@@ -1626,7 +2443,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Singed",
@@ -1640,7 +2464,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Mage"
+  ]
  },
  {
   "name": "Sion",
@@ -1653,7 +2484,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Sivir",
@@ -1665,7 +2503,13 @@
    "waveclear"
   ],
   "power": 0.62,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Skarner",
@@ -1680,7 +2524,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Smolder",
@@ -1695,7 +2546,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Sona",
@@ -1709,7 +2567,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Soraka",
@@ -1723,7 +2588,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Swain",
@@ -1739,7 +2611,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Sylas",
@@ -1752,7 +2631,14 @@
    "flex"
   ],
   "power": 0.67,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Mage",
+   "Assassin"
+  ]
  },
  {
   "name": "Syndra",
@@ -1764,7 +2650,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Tahm Kench",
@@ -1780,7 +2672,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Support"
+  ]
  },
  {
   "name": "Taliyah",
@@ -1794,7 +2693,14 @@
    "waveclear"
   ],
   "power": 0.68,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Talon",
@@ -1808,7 +2714,13 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Taric",
@@ -1822,7 +2734,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Tank"
+  ]
  },
  {
   "name": "Teemo",
@@ -1835,7 +2754,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Thresh",
@@ -1849,7 +2775,14 @@
    "protect"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Support",
+   "Tank"
+  ]
  },
  {
   "name": "Tristana",
@@ -1864,7 +2797,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Trundle",
@@ -1878,7 +2818,14 @@
    "split"
   ],
   "power": 0.61,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Tryndamere",
@@ -1890,7 +2837,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Twisted Fate",
@@ -1903,7 +2857,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Marksman"
+  ]
  },
  {
   "name": "Twitch",
@@ -1916,7 +2877,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Udyr",
@@ -1931,7 +2899,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Urgot",
@@ -1944,7 +2919,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Varus",
@@ -1956,7 +2938,14 @@
    "poke"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Mage"
+  ]
  },
  {
   "name": "Vayne",
@@ -1971,7 +2960,14 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman",
+   "Assassin"
+  ]
  },
  {
   "name": "Veigar",
@@ -1983,7 +2979,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Vel'Koz",
@@ -1999,7 +3001,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Vex",
@@ -2011,7 +3020,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "mixed",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Vi",
@@ -2023,7 +3038,14 @@
    "pick"
   ],
   "power": 0.71,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Viego",
@@ -2035,7 +3057,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Viktor",
@@ -2047,7 +3076,13 @@
    "waveclear"
   ],
   "power": 0.67,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Vladimir",
@@ -2062,7 +3097,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Fighter"
+  ]
  },
  {
   "name": "Volibear",
@@ -2077,7 +3119,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Warwick",
@@ -2092,7 +3141,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Wukong",
@@ -2107,7 +3163,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Xayah",
@@ -2118,7 +3181,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Xerath",
@@ -2134,7 +3203,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  },
  {
   "name": "Xin Zhao",
@@ -2146,7 +3222,14 @@
    "early"
   ],
   "power": 0.67,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Yasuo",
@@ -2160,7 +3243,14 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Yone",
@@ -2174,7 +3264,14 @@
    "scaling"
   ],
   "power": 0.65,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter",
+   "Assassin"
+  ]
  },
  {
   "name": "Yorick",
@@ -2187,7 +3284,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Fighter",
+   "Tank"
+  ]
  },
  {
   "name": "Yunara",
@@ -2198,7 +3302,13 @@
    "scaling"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Yuumi",
@@ -2212,7 +3322,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "early",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Zaahen",
@@ -2225,7 +3342,13 @@
    "flex"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Fighter"
+  ]
  },
  {
   "name": "Zac",
@@ -2238,7 +3361,14 @@
    "frontline"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "melee",
+  "scaling": "even",
+  "class_tags": [
+   "Tank",
+   "Fighter"
+  ]
  },
  {
   "name": "Zed",
@@ -2250,7 +3380,13 @@
    "pick"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "physical",
+  "range_class": "melee",
+  "scaling": "late",
+  "class_tags": [
+   "Assassin"
+  ]
  },
  {
   "name": "Zeri",
@@ -2262,7 +3398,13 @@
    "scaling"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "physical",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Marksman"
+  ]
  },
  {
   "name": "Ziggs",
@@ -2276,7 +3418,13 @@
    "waveclear"
   ],
   "power": 0.64,
-  "curated": true
+  "curated": true,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Zilean",
@@ -2292,7 +3440,14 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Support",
+   "Mage"
+  ]
  },
  {
   "name": "Zoe",
@@ -2304,7 +3459,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage"
+  ]
  },
  {
   "name": "Zyra",
@@ -2318,6 +3479,13 @@
    "waveclear"
   ],
   "power": 0.57,
-  "curated": false
+  "curated": false,
+  "damage_type": "magic",
+  "range_class": "ranged",
+  "scaling": "even",
+  "class_tags": [
+   "Mage",
+   "Support"
+  ]
  }
 ]

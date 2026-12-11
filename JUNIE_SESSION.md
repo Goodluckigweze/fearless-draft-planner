@@ -57,3 +57,7 @@ rules and scoring weights were not changed.
 Seventh session, 11 December 2026: Junie added series analytics in fearless/analytics.py, a deterministic pool exhaustion forecast by role across the remaining games with worst case and expected case, thin and dry game numbers, plain word warnings and stated assumptions, plus a heuristic damage and range balance forecast from the champion profiles, with tests in tests/test_analytics.py. Suite went
 from 135 tests before to 158 after, all passing. Engine legality
 rules and scoring weights were not changed.
+
+Eighth session, 11 December 2026: Junie added browser board data wiring: profile fields (damage type, range class, scaling, class tags) exported for all 173 champions into app/champions.js and app/champions.json and shown on the board, browser series save and load with localStorage and JSON export and import validated against Fearless rules, and a next game depth forecast line per role, with tests in tests/test_app_export.py and Node syntax and DOM simulation checks (no headless browser visual check). Suite went
+from 158 tests before to 161 after, all passing. Engine legality
+rules and scoring weights were not changed.
