@@ -22,8 +22,7 @@ Live board: https://goodluckigweze.github.io/fearless-draft-planner/
 
 Public repo: https://github.com/Goodluckigweze/fearless-draft-planner
 
-Demo video: to be added after upload by the entrant. The video file
-and YouTube title and description pack are prepared locally.
+Demo video: https://youtu.be/7ZqNJZSfK5U
 
 ## Inspiration
 
